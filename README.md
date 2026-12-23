@@ -1,0 +1,2 @@
+# Trustworthy-Retrieval-Augmented-Generation-Evaluating-and-Reducing-LLM-Hallucinations
+MSc dissertation project focused on evaluating and reducing LLM hallucinations through trustworthy Retrieval-Augmented Generation (RAG), evidence-constrained prompting, automated claim verification using NLI, and controlled revision or abstention. Includes RAGTruth experiments, robustness testing, and an interactive Streamlit dashboard.
